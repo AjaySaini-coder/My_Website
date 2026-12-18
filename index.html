@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopKart | Online Shopping</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-wrapper">
+      <a href="#" class="logo">Shop<span>Kart</span></a>
+
+      <form class="search-box">
+        <input type="text" placeholder="Search for laptops, headphones, shoes...">
+        <button type="submit">Search</button>
+      </form>
+
+      <nav class="nav-links">
+        <a href="#deals">Deals</a>
+        <a href="#categories">Categories</a>
+        <a href="#cart" class="cart-btn">Cart (2)</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Category Strip -->
+  <section id="categories" class="category-strip">
+    <div class="container category-list">
+      <a href="#deals" class="cat-card">💻 Laptops</a>
+      <a href="#deals" class="cat-card">📱 Mobiles</a>
+      <a href="#deals" class="cat-card">🎧 Audio</a>
+      <a href="#deals" class="cat-card">⌚ Watches</a>
+      <a href="#deals" class="cat-card">👟 Fashion</a>
+      <a href="#deals" class="cat-card">🎒 Backpacks</a>
+    </div>
+  </section>
+
+  <!-- Hero Promo Banner -->
+  <section class="container">
+    <div class="hero-banner">
+      <div class="hero-text">
+        <span class="badge">STUDENT FEST SALE</span>
+        <h1>Upgrade Your Coding &amp; College Setup</h1>
+        <p>Up to 40% off on laptops, mechanical keyboards, headphones, and campus essentials.</p>
+        <a href="#deals" class="hero-btn">Shop Top Deals</a>
+      </div>
+
+      <div class="hero-visual">
+        <div class="promo-box">
+          <div class="promo-tag">FLAT 40% OFF</div>
+          <h3>Tech Essentials</h3>
+          <p>Free 1-Day Student Delivery</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Deals Grid -->
+  <main id="deals" class="container section-space">
+    <div class="section-header">
+      <h2>Deals of the Day</h2>
+      <a href="#deals" class="view-all">View All &rarr;</a>
+    </div>
+
+    <div class="product-grid">
+      <!-- Product 1 -->
+      <article class="product-card">
+        <div class="product-thumb thumb-1">
+          <span class="discount">32% OFF</span>
+          <span class="emoji-icon">🎧</span>
+        </div>
+        <div class="product-info">
+          <span class="rating">★ 4.6</span>
+          <h3>Studio Wireless Headphones</h3>
+          <p class="specs">40h Battery • Deep Bass</p>
+          <div class="price-row">
+            <span class="price">₹2,499</span>
+            <span class="old-price">₹3,699</span>
+          </div>
+          <a href="#cart" class="add-cart-btn">Add to Cart</a>
+        </div>
+      </article>
+
+      <!-- Product 2 -->
+      <article class="product-card">
+        <div class="product-thumb thumb-2">
+          <span class="discount">25% OFF</span>
+          <span class="emoji-icon">⌚</span>
+        </div>
+        <div class="product-info">
+          <span class="rating">★ 4.4</span>
+          <h3>ChronoFit AMOLED Watch</h3>
+          <p class="specs">Bluetooth Calling • IP68</p>
+          <div class="price-row">
+            <span class="price">₹1,799</span>
+            <span class="old-price">₹2,399</span>
+          </div>
+          <a href="#cart" class="add-cart-btn">Add to Cart</a>
+        </div>
+      </article>
+
+      <!-- Product 3 -->
+      <article class="product-card">
+        <div class="product-thumb thumb-3">
+          <span class="discount">40% OFF</span>
+          <span class="emoji-icon">⌨️</span>
+        </div>
+        <div class="product-info">
+          <span class="rating">★ 4.8</span>
+          <h3>RGB Mechanical Keyboard</h3>
+          <p class="specs">Blue Switches • USB-C</p>
+          <div class="price-row">
+            <span class="price">₹2,199</span>
+            <span class="old-price">₹3,699</span>
+          </div>
+          <a href="#cart" class="add-cart-btn">Add to Cart</a>
+        </div>
+      </article>
+
+      <!-- Product 4 -->
+      <article class="product-card">
+        <div class="product-thumb thumb-4">
+          <span class="discount">35% OFF</span>
+          <span class="emoji-icon">🎒</span>
+        </div>
+        <div class="product-info">
+          <span class="rating">★ 4.5</span>
+          <h3>Waterproof Laptop Backpack</h3>
+          <p class="specs">Fits 15.6" Laptop • 28L</p>
+          <div class="price-row">
+            <span class="price">₹1,149</span>
+            <span class="old-price">₹1,799</span>
+          </div>
+          <a href="#cart" class="add-cart-btn">Add to Cart</a>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <!-- Pure CSS Popup Cart Modal (Works without JavaScript!) -->
+  <div id="cart" class="modal-overlay">
+    <div class="modal-box">
+      <div class="modal-top">
+        <h3>My Shopping Cart (2)</h3>
+        <a href="#" class="close-btn">&times;</a>
+      </div>
+      <div class="cart-item">
+        <span>🎧 Studio Wireless Headphones</span>
+        <strong>₹2,499</strong>
+      </div>
+      <div class="cart-item">
+        <span>🎒 Waterproof Laptop Backpack</span>
+        <strong>₹1,149</strong>
+      </div>
+      <div class="cart-total">
+        <span>Total Amount:</span>
+        <strong>₹3,648</strong>
+      </div>
+      <a href="#" class="checkout-btn">Proceed to Checkout</a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 ShopKart • Built with Pure HTML5 &amp; CSS3</p>
+    </div>
+  </footer>
+
+</body>
+</html>
